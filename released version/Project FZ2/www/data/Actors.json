@@ -1,0 +1,17 @@
+[
+null,
+{"id":1,"battlerName":"ik01","characterIndex":0,"characterName":"ik00","classId":1,"equips":[7,0,0,0,0],"faceIndex":0,"faceName":"ik0","traits":[{"code":41,"dataId":2,"value":1}],"initialLevel":5,"maxLevel":99,"name":"IK-1","nickname":"","note":"","profile":"似乎少了一部分记忆的K，为自己为什么被困在这里感到迷惑。"},
+{"id":2,"battlerName":"dingdd","characterIndex":0,"characterName":"ding","classId":7,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"ding","traits":[],"initialLevel":8,"maxLevel":99,"name":"dingding","nickname":"ding","note":"","profile":"班长"},
+{"id":3,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"ik222","characterIndex":0,"characterName":"ik22","classId":2,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"ik2","traits":[],"initialLevel":8,"maxLevel":99,"name":"ik-g","nickname":"","note":"","profile":""},
+{"id":6,"battlerName":"mos222","characterIndex":0,"characterName":"mos3","classId":9,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"mos3","traits":[],"initialLevel":8,"maxLevel":99,"name":"mos","nickname":"","note":"","profile":""},
+{"id":7,"battlerName":"mush11","characterIndex":0,"characterName":"mush11","classId":10,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"mush1","traits":[],"initialLevel":8,"maxLevel":99,"name":"mush","nickname":"","note":"","profile":""},
+{"id":8,"battlerName":"z1","characterIndex":0,"characterName":"z1","classId":8,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"z1","traits":[],"initialLevel":8,"maxLevel":99,"name":"-Z-","nickname":"","note":"","profile":"喜欢戴口罩的人，其实意外的好相处。"},
+{"id":9,"battlerName":"ik-m","characterIndex":0,"characterName":"ikm1","classId":5,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"ikm1","traits":[{"code":41,"dataId":2,"value":1}],"initialLevel":16,"maxLevel":99,"name":"IK-M","nickname":"","note":"","profile":"拥有毁灭的欲望"},
+{"id":10,"battlerName":"ikm222","characterIndex":0,"characterName":"ikm2","classId":6,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"ikm2","traits":[{"code":41,"dataId":2,"value":1}],"initialLevel":16,"maxLevel":99,"name":"IK-N","nickname":"","note":"","profile":"温润如水的魔法师大人"},
+{"id":11,"battlerName":"ik222","characterIndex":0,"characterName":"ik22","classId":2,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"ik2","traits":[],"initialLevel":7,"maxLevel":99,"name":"IK-T","nickname":"","note":"","profile":""},
+{"id":12,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":13,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":14,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""}
+]
